@@ -1,5 +1,11 @@
 @import "tailwindcss";
 
+/* Keep Tailwind 4.2's sans stack (4.3 switched to -apple-system/Segoe UI/Roboto/Noto Sans). The static Pages build
+   has no --font-geist-sans, so --font-ui is invalid there and the page falls back to this html font. */
+@theme {
+  --font-sans: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
 :root {
   color-scheme: light;
   --paper: #ffffff;
